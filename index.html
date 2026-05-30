@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IoT Sentinel Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <aside class="menu">
+        <h2>Sentinel Pro</h2>
+
+        <h3>Provisionar Sensor</h3>
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Nome do Sensor">
+
+        <select id="tipo">
+            <option value="Temperatura">Temperatura</option>
+            <option value="Pressão">Pressão</option>
+        </select>
+
+        <input
+            type="number"
+            id="valor"
+            placeholder="Valor">
+
+        <button id="btnAdicionar">
+            Inserir na Planta
+        </button>
+
+        <div class="estatisticas">
+            <p>Total: <span id="total">0</span></p>
+            <p>Críticos: <span id="criticos">0</span></p>
+            <p>Média: <span id="media">0</span></p>
+        </div>
+    </aside>
+
+    <main>
+
+        <h1>Painel de Telemetria Operacional</h1>
+
+        <section id="cards"></section>
+
+        <div class="grafico-container">
+            <canvas id="grafico"></canvas>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
